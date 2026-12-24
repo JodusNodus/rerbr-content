@@ -6,8 +6,9 @@
 
 ID is a manifest in packs/, FOLDER the finished car or stage. The archive goes to out/. A pack's pictures are
 pictures/ID/*.jpg, 1280x720, in the order of their names: the first is its card's in the launcher. They can change
-without a new version. Nothing leaves this computer: the commands that publish it are printed. $RERBR is the launcher that packs (default: rerbr on the path); $RERBR_KEY is
-the private key (default: ~/.config/rerbr/catalogue-key.pem).
+without a new version. Nothing leaves this computer: the commands that publish it are printed. $RERBR is the launcher
+that packs (default: the release build in the rerbr checkout beside this repository's); $RERBR_KEY is the private key
+(default: ~/.config/rerbr/catalogue-key.pem).
 """
 
 import hashlib
@@ -22,6 +23,12 @@ HERE = pathlib.Path(__file__).resolve().parent
 LIST = HERE / "catalogue.txt"
 RELEASES = "https://github.com/JodusNodus/rerbr-content/releases/download"
 FILES = "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main"
+GIT = subprocess.run(
+    ["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=HERE, capture_output=True, text=True, check=True
+).stdout.strip()
+# This repository's main checkout, from a worktree too.
+MAIN = pathlib.Path(GIT).parent
+RERBR = pathlib.Path(os.environ.get("RERBR", MAIN.parent / "rerbr/target/release/rerbr"))
 KEY = pathlib.Path(os.environ.get("RERBR_KEY", "~/.config/rerbr/catalogue-key.pem")).expanduser()
 # The key the launcher knows (KEYS in rerbr's official/catalogue.rs).
 PUBLIC = "decc1d184f518ec4729296ede08fef04acc825e9e1b0ae82472e8341041a6bc8"
@@ -99,16 +106,18 @@ def main():
         sys.exit(__doc__)
     path = HERE / "packs" / f"{sys.argv[1]}.json"
     manifest = json.loads(path.read_text())
+    if not RERBR.is_file():
+        sys.exit(f"{RERBR} is missing: cargo build --release -p rbr-launcher in rerbr, or set RERBR")
     archive = HERE / "out" / f"{manifest['id']}-{manifest['version']}.zip"
     texts = [HERE / "licences" / name for name in manifest["licence_texts"]]
     # Refuses a version that is in out/ already.
-    packed = subprocess.run([os.environ.get("RERBR", "rerbr"), "--pack", sys.argv[2], path, archive.parent, *texts])
+    packed = subprocess.run([RERBR, "--pack", sys.argv[2], path, archive.parent, *texts])
     if packed.returncode:
         sys.exit(packed.returncode)
     tag = add(manifest, archive)
     print(f"\n{tag} is in catalogue.txt. To publish it, the archive first:\n")
     print(f"  gh release create {tag} {archive.relative_to(HERE)} --title '{manifest['name']} {manifest['version']}' --notes ''")
-    print(f"  git add packs pictures catalogue.txt && git commit -m '{tag}' && git push")
+    print(f"  git add packs pictures licences catalogue.txt && git commit -m '{tag}' && git push")
 
 
 if __name__ == "__main__":
