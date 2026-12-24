@@ -1,0 +1,57 @@
+ec03664f5e46f1096b7e318bc7f1f6db29c6444eca336045b296aebc64e82bc9695dd03532bab65da102c18eb486a55d6b00924c8bbfc13095534e099734570e
+{
+ "packs": [
+  {
+   "format": 1,
+   "id": "vw-golf-ii-gti-16v-gra",
+   "kind": "car",
+   "name": "VW Golf II GTI 16V Group A",
+   "about": "The front-wheel-drive Group A Golf, with tarmac, gravel and snow setups and its works livery",
+   "version": "1.0.0",
+   "folder": "vw-golf-ii-gti-16v-gra",
+   "driving": 1,
+   "min_rerbr": "0.1.0-alpha.11",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/vw-golf-ii-gti-16v-gra-1.0.0/vw-golf-ii-gti-16v-gra-1.0.0.zip",
+   "size": 83010728,
+   "sha256": "3def17a307c5874d9fb5caa22185e0495bf85c05e7252c3eb7367822148e5b19"
+  },
+  {
+   "format": 1,
+   "id": "playground",
+   "kind": "stage",
+   "name": "Playground (rerbr)",
+   "about": "Free roam on gravel and tarmac",
+   "version": "0.41.0",
+   "folder": "Playground (rerbr)",
+   "driving": 1,
+   "min_rerbr": "0.1.0-alpha.11",
+   "licence": "GPL-3.0-or-later",
+   "credits": [
+    "Black poplar (74/105) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Five Birch trees pack by LOLIPOP (sketchfab.com/lolipop_1707), CC-BY-4.0, changed by ReRBR",
+    "Larch tree by Georgeous (sketchfab.com/intice184), CC-BY-4.0, changed by ReRBR",
+    "Petiolate oak tree by Georgeous (sketchfab.com/intice184), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (39/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (70/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (84/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (15/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (19/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (20/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (25/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Microsoft Rocketbox avatars (github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft, MIT, changed by ReRBR"
+   ],
+   "licence_texts": [
+    "GPL-3.0.txt",
+    "MIT-Microsoft-Rocketbox.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/playground-0.41.0/playground-0.41.0.zip",
+   "size": 144914790,
+   "sha256": "d22247cab54bf68d0bf2e8fb417bcb505175314ea96452cc436a1afa918dd2e5"
+  }
+ ]
+}

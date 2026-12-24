@@ -3,6 +3,7 @@
   "id": "playground",
   "kind": "stage",
   "name": "Playground (rerbr)",
+  "about": "Free roam on gravel and tarmac",
   "version": "0.41.0",
   "folder": "Playground (rerbr)",
   "driving": 1,
@@ -21,5 +22,9 @@
     "Norway spruce (20/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
     "Norway spruce (25/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
     "Microsoft Rocketbox avatars (github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft, MIT, changed by ReRBR"
+  ],
+  "licence_texts": [
+    "GPL-3.0.txt",
+    "MIT-Microsoft-Rocketbox.txt"
   ]
 }

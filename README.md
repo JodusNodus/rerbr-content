@@ -3,14 +3,17 @@
 The finished cars and stages of [ReRBR](https://github.com/JodusNodus/rerbr), as packs its launcher installs. Nothing is
 built here: this repository holds what was built, not its sources.
 
-**No pack is published yet.** The launcher will list them under Get more cars… and Get more stages….
+The launcher lists them under Get more cars… and Get more stages…, and keeps the installed cars up to date. To install
+one by hand, take its `.zip` from the releases and drop it on the launcher.
 
 ## What is here
 
 | Path | Contents |
 | --- | --- |
 | `packs/<id>.json` | Each pack's manifest: name, version, licence and credits. ReRBR's `docs/packs.md` defines it |
-| `licences/` | The texts of the licences the packs name |
+| `licences/` | The texts of the licences the packs name; each pack holds its own |
+| `catalogue.txt` | The list the launcher reads, over GitHub Pages: a signature, then each version's manifest, URL, size and SHA-256 |
+| `publish.py` | Packs a car or stage and adds it to the list; it prints the commands that publish it |
 | Releases | The packs themselves, one release per version (`<id>-<version>`) |
 
 A published version never changes. A fix is a new version.
