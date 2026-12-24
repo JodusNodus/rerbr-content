@@ -1,4 +1,4 @@
-ec03664f5e46f1096b7e318bc7f1f6db29c6444eca336045b296aebc64e82bc9695dd03532bab65da102c18eb486a55d6b00924c8bbfc13095534e099734570e
+a8dc6a057640383c5dd21278273b1783cc2d4eea8bc1244517542603b8327c1734c8a66c27c85dc4afa84f1d5855b78e30488c9ee0ba0eae96c01ad124a05e04
 {
  "packs": [
   {
@@ -52,6 +52,25 @@ ec03664f5e46f1096b7e318bc7f1f6db29c6444eca336045b296aebc64e82bc9695dd03532bab65d
    "url": "https://github.com/JodusNodus/rerbr-content/releases/download/playground-0.41.0/playground-0.41.0.zip",
    "size": 144914790,
    "sha256": "d22247cab54bf68d0bf2e8fb417bcb505175314ea96452cc436a1afa918dd2e5"
+  },
+  {
+   "format": 1,
+   "id": "lancia-rally-037-grb",
+   "kind": "car",
+   "name": "Lancia Rally 037 Evolution Group B",
+   "about": "The supercharged, mid-engined Group B Lancia of 1983, with tarmac, gravel and snow setups and its works livery",
+   "version": "1.0.0",
+   "folder": "lancia-rally-037-grb",
+   "driving": 1,
+   "min_rerbr": "0.1.0-alpha.11",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/lancia-rally-037-grb-1.0.0/lancia-rally-037-grb-1.0.0.zip",
+   "size": 123498580,
+   "sha256": "150f1d794e60eba56bb3b1457d5946970b92f8d855a4f458f4a09aa34388c958"
   }
  ]
 }
