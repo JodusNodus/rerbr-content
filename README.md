@@ -11,9 +11,10 @@ one by hand, take its `.zip` from the releases and drop it on the launcher.
 | Path | Contents |
 | --- | --- |
 | `packs/<id>.json` | Each pack's manifest: name, version, licence and credits. ReRBR's `docs/packs.md` defines it |
+| `pictures/<id>/` | Each pack's pictures for the launcher's gallery, 1280x720 JPEGs in the order of their names |
 | `licences/` | The texts of the licences the packs name; each pack holds its own |
-| `catalogue.txt` | The list the launcher reads, over GitHub Pages: a signature, then each version's manifest, URL, size and SHA-256 |
-| `publish.py` | Packs a car or stage and adds it to the list; it prints the commands that publish it |
+| `catalogue.txt` | The list the launcher reads: a signature, then each version's manifest, URL, size, SHA-256 and pictures |
+| `publish.py` | Packs a car or stage and adds it to the list, or only renews its pictures; it prints the commands that publish it |
 | Releases | The packs themselves, one release per version (`<id>-<version>`) |
 
 A published version never changes. A fix is a new version.
