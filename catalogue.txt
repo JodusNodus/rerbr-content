@@ -1,4 +1,4 @@
-ec03664f5e46f1096b7e318bc7f1f6db29c6444eca336045b296aebc64e82bc9695dd03532bab65da102c18eb486a55d6b00924c8bbfc13095534e099734570e
+40860452ca3015c180157e55409d2eecea7a0df439a8b7bfde561990de357ab40918b539151ed8d4dfae6d7698961051f3ee6200f71006ee59c0432c3b773a02
 {
  "packs": [
   {
@@ -18,7 +18,25 @@ ec03664f5e46f1096b7e318bc7f1f6db29c6444eca336045b296aebc64e82bc9695dd03532bab65d
    ],
    "url": "https://github.com/JodusNodus/rerbr-content/releases/download/vw-golf-ii-gti-16v-gra-1.0.0/vw-golf-ii-gti-16v-gra-1.0.0.zip",
    "size": 83010728,
-   "sha256": "3def17a307c5874d9fb5caa22185e0495bf85c05e7252c3eb7367822148e5b19"
+   "sha256": "3def17a307c5874d9fb5caa22185e0495bf85c05e7252c3eb7367822148e5b19",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/1.jpg",
+     "sha256": "ff66382a0ce5c2dd50f1148c131e0e81e17e87d49c5e6c48d47b56a4b75e9bac"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/2.jpg",
+     "sha256": "6917f656aad8d6ca2b1c83f3a3ad9a39e3fd3bd0b8ae61fe524cff36af404f39"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/3.jpg",
+     "sha256": "a72b6b2240e1293166c75f2ce044504a94fbf96aa117fa4b0b89929dfc99c39c"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
+     "sha256": "a330bdec52ed37d58d31881d52784e37993d6035691f6bfb8ca7e86bb71563e8"
+    }
+   ]
   },
   {
    "format": 1,
@@ -51,7 +69,25 @@ ec03664f5e46f1096b7e318bc7f1f6db29c6444eca336045b296aebc64e82bc9695dd03532bab65d
    ],
    "url": "https://github.com/JodusNodus/rerbr-content/releases/download/playground-0.41.0/playground-0.41.0.zip",
    "size": 144914790,
-   "sha256": "d22247cab54bf68d0bf2e8fb417bcb505175314ea96452cc436a1afa918dd2e5"
+   "sha256": "d22247cab54bf68d0bf2e8fb417bcb505175314ea96452cc436a1afa918dd2e5",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/1.jpg",
+     "sha256": "65f66c80a8a3b6509fcc86c8c245db0ced6694741813f76e3ad96e48cb5339a4"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/2.jpg",
+     "sha256": "eec8d724c6661e4dde914d6e68b5bd44dc864398582100cabfe43dc303f66c88"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/3.jpg",
+     "sha256": "e33ac2cf62317dad9a854a6f9b7ea1b1540ce3d27d196e82506f586e1596f03e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
+     "sha256": "d832c5d1d8ff98ff236a698e351464402a517ddb19792653dd33a72a9b07ea26"
+    }
+   ]
   }
  ]
 }
