@@ -3,7 +3,7 @@
 The finished cars and stages of [ReRBR](https://github.com/JodusNodus/rerbr), as packs its launcher installs. Nothing is
 built here: this repository holds what was built, not its sources.
 
-The launcher lists them under Get more cars… and Get more stages…, and keeps the installed cars up to date. To install
+The launcher lists them under Get more cars… and Get more stages…, and says when an installed one has an update. To install
 one by hand, take its `.zip` from the releases and drop it on the launcher.
 
 ## What is here
