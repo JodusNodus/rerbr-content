@@ -1,4 +1,4 @@
-d25b985090f204f9ae85bcc656ae67eb1bf48ebfea13ee9d1d4ccb3dcb9f374d9c5b21e31e34d916c3972fe0431baa5859ef38023da14ae6b5feefc1ed826d0c
+63e91e1f6942009e278aa71fdd9c52def67a27e8f3f491104e1ba75a227c1fc665e375f833458b03d0d829daa0b7e4a88998fcce67fed8ccf7b2bbcc121cb40b
 {
  "packs": [
   {
@@ -165,43 +165,6 @@ d25b985090f204f9ae85bcc656ae67eb1bf48ebfea13ee9d1d4ccb3dcb9f374d9c5b21e31e34d916
   },
   {
    "format": 1,
-   "id": "vw-golf-ii-gti-16v-gra",
-   "kind": "car",
-   "name": "VW Golf II GTI 16V Group A",
-   "about": "The front-wheel-drive Group A Golf of 1987, in its works livery or plain red, with tarmac, gravel and snow setups",
-   "version": "1.1.0",
-   "folder": "vw-golf-ii-gti-16v-gra",
-   "driving": 2,
-   "min_rerbr": "0.1.0-alpha.12",
-   "licence": "GPL-3.0-or-later",
-   "credits": [],
-   "licence_texts": [
-    "GPL-3.0.txt"
-   ],
-   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/vw-golf-ii-gti-16v-gra-1.1.0/vw-golf-ii-gti-16v-gra-1.1.0.zip",
-   "size": 82326405,
-   "sha256": "60a55b39841c302747e70f055be54c0105a98b5e1e7bb0f14ecdb605b075e53e",
-   "pictures": [
-    {
-     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/1.jpg",
-     "sha256": "6ff4399a96335369e278e271d55abe1e0fbbc96a3f8369e11a0a9f20c073e375"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/2.jpg",
-     "sha256": "ce09d2ecdcd7e6b7ee66765b72ee496c56efec2371c083242ea2594cd10ecbcf"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/3.jpg",
-     "sha256": "bcd51f1ce22e33b598948139a360e5183678a42852bb4eae9fca861ebf553bf0"
-    },
-    {
-     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
-     "sha256": "2f32459304cc3bc77d40beb52d28671896cbff861078a84634886b3e671184ac"
-    }
-   ]
-  },
-  {
-   "format": 1,
    "id": "citroen-saxo-s1600",
    "kind": "car",
    "name": "Citroën Saxo Super 1600",
@@ -271,6 +234,43 @@ d25b985090f204f9ae85bcc656ae67eb1bf48ebfea13ee9d1d4ccb3dcb9f374d9c5b21e31e34d916
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/4.jpg",
      "sha256": "4cbb302ecdec777ed41754c6bbec6a53fe181311c5a120968b517ad5c90f62d3"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "vw-golf-ii-gti-16v-gra",
+   "kind": "car",
+   "name": "VW Golf II GTI 16V Group A",
+   "about": "The front-wheel-drive Group A Golf of 1987, in its works livery or plain red, with tarmac, gravel and snow setups",
+   "version": "1.1.0",
+   "folder": "vw-golf-ii-gti-16v-gra",
+   "driving": 1,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/vw-golf-ii-gti-16v-gra-1.1.0/vw-golf-ii-gti-16v-gra-1.1.0.zip",
+   "size": 82326403,
+   "sha256": "c6bce062c913dac36147caa9d873d4a0e3fd6d8174f5dcf45d0909c47a032715",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/1.jpg",
+     "sha256": "6ff4399a96335369e278e271d55abe1e0fbbc96a3f8369e11a0a9f20c073e375"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/2.jpg",
+     "sha256": "ce09d2ecdcd7e6b7ee66765b72ee496c56efec2371c083242ea2594cd10ecbcf"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/3.jpg",
+     "sha256": "bcd51f1ce22e33b598948139a360e5183678a42852bb4eae9fca861ebf553bf0"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
+     "sha256": "2f32459304cc3bc77d40beb52d28671896cbff861078a84634886b3e671184ac"
     }
    ]
   }

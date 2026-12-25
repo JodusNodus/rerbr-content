@@ -6,7 +6,7 @@
   "about": "The front-wheel-drive Group A Golf of 1987, in its works livery or plain red, with tarmac, gravel and snow setups",
   "version": "1.1.0",
   "folder": "vw-golf-ii-gti-16v-gra",
-  "driving": 2,
+  "driving": 1,
   "min_rerbr": "0.1.0-alpha.12",
   "licence": "GPL-3.0-or-later",
   "credits": [],

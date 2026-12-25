@@ -6,7 +6,7 @@ from rerbr-tracks. `README.md` has the layout; the manifest's fields are in rerb
 - A push or a release here reaches players at their next start of the launcher. Do either only when the user asked for
   that pack and version. Prepare it locally, commit, and show what would go out.
 - A published version never changes: neither its release's file nor its entry. A fix is a new `version`. Raise `driving`
-  too when the car or stage drives differently; ReRBR's times do not go by it yet (rerbr's `notes/sources.md`), so say so
+  too when the car or stage itself drives differently, not for a default setup; ReRBR's times do not go by it yet (rerbr's `notes/sources.md`), so say so
   when handing over the first version that raises it. A `folder` and an `id` stay the same for good.
 - The archive goes up before the list: `gh release create`, then the push. `publish.py` prints both commands.
 - `catalogue.txt` is signed: only `publish.py` writes it. The key is `~/.config/rerbr/catalogue-key.pem`; never print it,
