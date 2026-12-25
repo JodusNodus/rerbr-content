@@ -1,4 +1,4 @@
-40860452ca3015c180157e55409d2eecea7a0df439a8b7bfde561990de357ab40918b539151ed8d4dfae6d7698961051f3ee6200f71006ee59c0432c3b773a02
+d25b985090f204f9ae85bcc656ae67eb1bf48ebfea13ee9d1d4ccb3dcb9f374d9c5b21e31e34d916c3972fe0431baa5859ef38023da14ae6b5feefc1ed826d0c
 {
  "packs": [
   {
@@ -22,19 +22,19 @@
    "pictures": [
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/1.jpg",
-     "sha256": "ff66382a0ce5c2dd50f1148c131e0e81e17e87d49c5e6c48d47b56a4b75e9bac"
+     "sha256": "6ff4399a96335369e278e271d55abe1e0fbbc96a3f8369e11a0a9f20c073e375"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/2.jpg",
-     "sha256": "6917f656aad8d6ca2b1c83f3a3ad9a39e3fd3bd0b8ae61fe524cff36af404f39"
+     "sha256": "ce09d2ecdcd7e6b7ee66765b72ee496c56efec2371c083242ea2594cd10ecbcf"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/3.jpg",
-     "sha256": "a72b6b2240e1293166c75f2ce044504a94fbf96aa117fa4b0b89929dfc99c39c"
+     "sha256": "bcd51f1ce22e33b598948139a360e5183678a42852bb4eae9fca861ebf553bf0"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
-     "sha256": "a330bdec52ed37d58d31881d52784e37993d6035691f6bfb8ca7e86bb71563e8"
+     "sha256": "2f32459304cc3bc77d40beb52d28671896cbff861078a84634886b3e671184ac"
     }
    ]
   },
@@ -86,6 +86,191 @@
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
      "sha256": "d832c5d1d8ff98ff236a698e351464402a517ddb19792653dd33a72a9b07ea26"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "alpine-a110-1600s-gr4",
+   "kind": "car",
+   "name": "Alpine A110 1600S Group 4",
+   "about": "The rear-engined Alpine of 1971, in the marks of the works cars or plain blue, with tarmac, gravel and snow setups",
+   "version": "1.0.0",
+   "folder": "alpine-a110-1600s-gr4",
+   "driving": 1,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/alpine-a110-1600s-gr4-1.0.0/alpine-a110-1600s-gr4-1.0.0.zip",
+   "size": 82306178,
+   "sha256": "e7e0952e384da15c4313bad385f11e414ef0e7a066dac1716d38f5d4e30b6cb2",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/alpine-a110-1600s-gr4/1.jpg",
+     "sha256": "f13477be4512cb1f830a0e27651b4d92f26ec046203cbb8aed8e76de0a96a94d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/alpine-a110-1600s-gr4/2.jpg",
+     "sha256": "3e528c38b7158756fffa228bbcc0f4cde0cb2fab794cd82013501fc1c6567947"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/alpine-a110-1600s-gr4/3.jpg",
+     "sha256": "725e451f72cf55aed8e5604f09d5af78b8e8420df9c07ebc76ec429da2c4595d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/alpine-a110-1600s-gr4/4.jpg",
+     "sha256": "e721628e1fe2d52627ca9bcd52bb580708261bc1c1243256ea0e881aa012d85f"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "lancia-rally-037-grb",
+   "kind": "car",
+   "name": "Lancia Rally 037 Evolution Group B",
+   "about": "The supercharged, mid-engined Group B Lancia of 1983, in its works livery or plain red, with tarmac, gravel and snow setups",
+   "version": "1.0.0",
+   "folder": "lancia-rally-037-grb",
+   "driving": 1,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/lancia-rally-037-grb-1.0.0/lancia-rally-037-grb-1.0.0.zip",
+   "size": 86608471,
+   "sha256": "b9910ec5334961e68cd7ed7856e8c33319ec7b622c18fbcfe5c49ff68d869681",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/lancia-rally-037-grb/1.jpg",
+     "sha256": "30676956e39f1adde73dab606bf6c50e0c5003fc470c1990c23f6aa9560a5a37"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/lancia-rally-037-grb/2.jpg",
+     "sha256": "8ebf59acf97ba461dd7e41a9a0aa6e2e18ff53113e115970ed2461e07a26e837"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/lancia-rally-037-grb/3.jpg",
+     "sha256": "d68ba52e96426492496fe9170fd0c8380bc8b080bd494c50f74119d957f6b4dd"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/lancia-rally-037-grb/4.jpg",
+     "sha256": "bed91c4a22bd57fc869949190c02fb717fc4800cb09d1327bcef76056318be19"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "vw-golf-ii-gti-16v-gra",
+   "kind": "car",
+   "name": "VW Golf II GTI 16V Group A",
+   "about": "The front-wheel-drive Group A Golf of 1987, in its works livery or plain red, with tarmac, gravel and snow setups",
+   "version": "1.1.0",
+   "folder": "vw-golf-ii-gti-16v-gra",
+   "driving": 2,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/vw-golf-ii-gti-16v-gra-1.1.0/vw-golf-ii-gti-16v-gra-1.1.0.zip",
+   "size": 82326405,
+   "sha256": "60a55b39841c302747e70f055be54c0105a98b5e1e7bb0f14ecdb605b075e53e",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/1.jpg",
+     "sha256": "6ff4399a96335369e278e271d55abe1e0fbbc96a3f8369e11a0a9f20c073e375"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/2.jpg",
+     "sha256": "ce09d2ecdcd7e6b7ee66765b72ee496c56efec2371c083242ea2594cd10ecbcf"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/3.jpg",
+     "sha256": "bcd51f1ce22e33b598948139a360e5183678a42852bb4eae9fca861ebf553bf0"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
+     "sha256": "2f32459304cc3bc77d40beb52d28671896cbff861078a84634886b3e671184ac"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "citroen-saxo-s1600",
+   "kind": "car",
+   "name": "Citroën Saxo Super 1600",
+   "about": "The front-wheel-drive Super 1600 Saxo of 2001, in its works livery or plain red, with tarmac, gravel and snow setups",
+   "version": "1.0.0",
+   "folder": "citroen-saxo-s1600",
+   "driving": 1,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/citroen-saxo-s1600-1.0.0/citroen-saxo-s1600-1.0.0.zip",
+   "size": 87698723,
+   "sha256": "ab0bdc6e9e38211b1260d424314968083c1a2481863b7111c999b4e9603f92ca",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/citroen-saxo-s1600/1.jpg",
+     "sha256": "647d2682bba3fe0a5c2c559c8d0fab6cdf65f499412c998e8c39041638570898"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/citroen-saxo-s1600/2.jpg",
+     "sha256": "f4c7881b6559f139279c6d62c42d7c5b837d4f6b1e2d160d104680fd1e77266c"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/citroen-saxo-s1600/3.jpg",
+     "sha256": "743ab51b55a767a1af8b94262f0afd70458b068734e0a221679642f5777550b0"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/citroen-saxo-s1600/4.jpg",
+     "sha256": "436ad9bc00ea402cdbd0453ef908e6db86491382b05d7dd76e7ba6ddb0b3d8b4"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "ford-sierra-rs-cosworth-4x4-gra",
+   "kind": "car",
+   "name": "Ford Sierra RS Cosworth 4x4 Group A",
+   "about": "The turbocharged, four-wheel-drive Group A Sierra of 1991, in its works livery or plain white, with tarmac, gravel and snow setups",
+   "version": "1.0.0",
+   "folder": "ford-sierra-rs-cosworth-4x4-gra",
+   "driving": 1,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/ford-sierra-rs-cosworth-4x4-gra-1.0.0/ford-sierra-rs-cosworth-4x4-gra-1.0.0.zip",
+   "size": 78926215,
+   "sha256": "b171d6d7fafaf657e7618ac9f7c5a2d7a82b709c4c669bcd163175cf9bc4aa82",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/1.jpg",
+     "sha256": "4a5a763b1984572b3c7b5d9cbb5a256742dd2fe5723e9e46014c02c80d4a04fd"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/2.jpg",
+     "sha256": "67d566be43dd8fd59b830297eaad896cdede94bfaae95ec30922f486533cbc01"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/3.jpg",
+     "sha256": "7c28302d9f58170f10a5fe63b2ce6bc79b229f541e8c3c9898f27a93468cb902"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/4.jpg",
+     "sha256": "4cbb302ecdec777ed41754c6bbec6a53fe181311c5a120968b517ad5c90f62d3"
     }
    ]
   }

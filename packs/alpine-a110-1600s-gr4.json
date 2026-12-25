@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "alpine-a110-1600s-gr4",
+  "kind": "car",
+  "name": "Alpine A110 1600S Group 4",
+  "about": "The rear-engined Alpine of 1971, in the marks of the works cars or plain blue, with tarmac, gravel and snow setups",
+  "version": "1.0.0",
+  "folder": "alpine-a110-1600s-gr4",
+  "driving": 1,
+  "min_rerbr": "0.1.0-alpha.12",
+  "licence": "GPL-3.0-or-later",
+  "credits": [],
+  "licence_texts": [
+    "GPL-3.0.txt"
+  ]
+}

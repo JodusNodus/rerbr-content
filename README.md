@@ -15,6 +15,7 @@ one by hand, take its `.zip` from the releases and drop it on the launcher.
 | `licences/` | The texts of the licences the packs name; each pack holds its own |
 | `catalogue.txt` | The list the launcher reads: a signature, then each version's manifest, URL, size, SHA-256 and pictures |
 | `publish.py` | Packs a car or stage and adds it to the list, or only renews its pictures; it prints the commands that publish it |
+| `shots.py` | Takes the pictures of a car, on the Playground |
 | Releases | The packs themselves, one release per version (`<id>-<version>`) |
 
 A published version never changes. A fix is a new version.

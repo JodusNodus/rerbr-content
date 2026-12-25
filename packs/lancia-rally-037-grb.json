@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "lancia-rally-037-grb",
+  "kind": "car",
+  "name": "Lancia Rally 037 Evolution Group B",
+  "about": "The supercharged, mid-engined Group B Lancia of 1983, in its works livery or plain red, with tarmac, gravel and snow setups",
+  "version": "1.0.0",
+  "folder": "lancia-rally-037-grb",
+  "driving": 1,
+  "min_rerbr": "0.1.0-alpha.12",
+  "licence": "GPL-3.0-or-later",
+  "credits": [],
+  "licence_texts": [
+    "GPL-3.0.txt"
+  ]
+}
