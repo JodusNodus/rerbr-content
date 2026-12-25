@@ -4,7 +4,7 @@
   "kind": "car",
   "name": "Ford Sierra RS Cosworth 4x4 Group A",
   "about": "The turbocharged, four-wheel-drive Group A Sierra of 1991. Built for ReRBR's Experimental physics, where it drives best. In its works livery or plain white, with tarmac, gravel and snow setups",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "folder": "ford-sierra-rs-cosworth-4x4-gra",
   "driving": 1,
   "min_rerbr": "0.1.0-alpha.12",
