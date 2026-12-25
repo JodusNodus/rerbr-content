@@ -1,4 +1,4 @@
-7346ccf851c794d8aaae056b85c1c62261e4575f67bc070f8da455253cfa52e6363ffdc23213f337ab7fc154bd998aba9749c931436e5854bddf9984ec60b200
+2034a8e14fd6ddd5928315f0b4f7dd648babf847cac3346e2e5530d5edcff1e268580bd2186481dc9d7a37561b8230f399203ea1ffdfbb0b3b313e342217c407
 {
  "packs": [
   {
@@ -303,8 +303,8 @@
     "MIT-Microsoft-Rocketbox.txt"
    ],
    "url": "https://github.com/JodusNodus/rerbr-content/releases/download/playground-0.42.0/playground-0.42.0.zip",
-   "size": 281966553,
-   "sha256": "dc8c603b41003c08d17b180ac041d4f11ba6cfe830d7939682d8842bfa05ef65",
+   "size": 277948148,
+   "sha256": "f0b42246b47cd4b9736bf2f58980bdad174800cceb5bed6cf831cd26c0cc4927",
    "pictures": [
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/1.jpg",
