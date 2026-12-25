@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "citroen-saxo-s1600",
+  "kind": "car",
+  "name": "Citroën Saxo Super 1600",
+  "about": "The front-wheel-drive Super 1600 Saxo of 2001, in its works livery or plain red, with tarmac, gravel and snow setups",
+  "version": "1.0.0",
+  "folder": "citroen-saxo-s1600",
+  "driving": 1,
+  "min_rerbr": "0.1.0-alpha.12",
+  "licence": "GPL-3.0-or-later",
+  "credits": [],
+  "licence_texts": [
+    "GPL-3.0.txt"
+  ]
+}

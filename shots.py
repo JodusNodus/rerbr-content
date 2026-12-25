@@ -21,12 +21,14 @@ import publish
 
 RERBR = publish.RERBR.resolve().parents[2]
 BUILD = RERBR / "target/release"
-# The frame of the drive, whether in the first livery, and the viewer's arguments.
+# The frame of the drive, whether in the car's own paint (or its first skin), and the viewer's arguments.
 SHOTS = {
     "slide": (5500, True, "--fov 45 --flyby 7,-3.2,0.8 --sun golden"),
     "front": (1500, True, "--fov 45 --flyby 6.5,2.6,0.6 --sun best"),
     "back": (2600, True, "--fov 45 --flyby -6.5,2.6,0.9 --sun best"),
     "cockpit": (2600, True, "--view cockpit --fov 65 --no-particles --sun best"),
+    "night": (2600, True, "--view cockpit --fov 65 --no-particles --sun night"),
+    "turn": (3600, True, "--fov 45 --flyby 7,-3,0.9 --sun best"),
     "paint": (3600, False, "--fov 45 --flyby 7,-3,0.9 --sun best"),
     "chase": (4500, True, "--sun best"),
     "wide": (14000, True, "--fov 60 --flyby 26,14,9 --sun golden"),
@@ -50,7 +52,7 @@ def main():
     if not yard or not (car / "car.json").exists():
         sys.exit("needs a car's folder, and the Playground's archive in out/ (it is on the releases page)")
     out.mkdir(parents=True, exist_ok=True)
-    livery = next(iter(sorted(car.glob("Cars/*/skins/*"))), None)
+    skin = next(iter(sorted(car.glob("Cars/*/skins/*"))), "none")
     with tempfile.TemporaryDirectory(prefix="shots-") as home:
         home = pathlib.Path(home)
         zipfile.ZipFile(yard).extractall(home / "official/tracks")
@@ -68,8 +70,8 @@ def main():
         lines = subprocess.run([publish.RERBR, "--command", *programs], env=env, capture_output=True, text=True, check=True)
 
         def take(shot):
-            at, dressed, args = SHOTS[shot]
-            args = args.split() + (["--car-skin", str(livery)] if dressed and livery else [])
+            at, own, args = SHOTS[shot]
+            args = args.split() + ["--car-skin", "none" if own else str(skin)]
             png = home / f"{shot}.png"
             what = {"view": "chase", "args": args, "at": at}
             env, command = shots.shot_command(BUILD, lines.stdout.splitlines(), what, png, "1920x1080")

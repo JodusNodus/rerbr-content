@@ -32,13 +32,14 @@ same after a conflict in `catalogue.txt`: the list is signed as a whole and cann
 ## Pictures
 
 `pictures/ID/1.jpg`, `2.jpg`…: 1280x720 JPEGs of at most 700 kB, four or so, the first being the card's. They show only our
-own content: a car on the Playground, a stage with one of our cars; never an RBR, community or converted stage or car. A
-car's own `game-shots.py` in rerbr-cars drives on a converted stage, so its shots are not for here. This one takes them:
+own content: a car on the Playground, a stage with one of our cars; never an RBR, community or converted stage or car.
+rerbr-cars' `./car previews` are for judging a car. These are taken with:
 
     ~/Projects/rerbr/scripts/heavy.sh ./shots.py CAR_FOLDER OUT      # CAR_FOLDER: cars/ID/build/ID in rerbr-cars
 
-Look at all of them and copy the best to `pictures/ID/`. `./publish.py` without arguments then signs the list with the
-pictures as they are; new pictures need no new version.
+Look at all of them and copy the best to `pictures/ID/`: `turn` in the heritage paint for the card, `cockpit`, `night`, and
+`paint`, the stock colour. `./publish.py` without arguments then signs the list with the pictures as they are; new pictures
+need no new version.
 
 ## Trying it first
 
