@@ -1,4 +1,4 @@
-63e91e1f6942009e278aa71fdd9c52def67a27e8f3f491104e1ba75a227c1fc665e375f833458b03d0d829daa0b7e4a88998fcce67fed8ccf7b2bbcc121cb40b
+7b233a367f55049741c86c391408053c34fe9f19b17031372f224c47cf5409d9a85a12f4ee21432a58b33b2c6143cca1a538607a8e7d955df018a207b8641001
 {
  "packs": [
   {
@@ -73,19 +73,19 @@
    "pictures": [
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/1.jpg",
-     "sha256": "65f66c80a8a3b6509fcc86c8c245db0ced6694741813f76e3ad96e48cb5339a4"
+     "sha256": "1fb765612200e3c0badbf2a18bc82017e24cadab2c7e5a78b8ae241450d1c22d"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/2.jpg",
-     "sha256": "eec8d724c6661e4dde914d6e68b5bd44dc864398582100cabfe43dc303f66c88"
+     "sha256": "6ed998753250ae695b15dc480fc0fa7759b85cd7f9f99ae4fb657b07760bb3b2"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/3.jpg",
-     "sha256": "e33ac2cf62317dad9a854a6f9b7ea1b1540ce3d27d196e82506f586e1596f03e"
+     "sha256": "386c3828b24c0a846db8af31a99080350e140d53875e3c322707aacfb43a9dcd"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
-     "sha256": "d832c5d1d8ff98ff236a698e351464402a517ddb19792653dd33a72a9b07ea26"
+     "sha256": "ffaab38c12135c3419b82af3feced0c5f59db3cb44f25f1169b5fa0b8c15ad5e"
     }
    ]
   },
@@ -271,6 +271,56 @@
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
      "sha256": "2f32459304cc3bc77d40beb52d28671896cbff861078a84634886b3e671184ac"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "playground",
+   "kind": "stage",
+   "name": "Playground (rerbr)",
+   "about": "Free roam on gravel and tarmac: a test centre in an Ardennes valley",
+   "version": "0.42.0",
+   "folder": "Playground (rerbr)",
+   "driving": 2,
+   "min_rerbr": "0.1.0-alpha.11",
+   "licence": "GPL-3.0-or-later",
+   "credits": [
+    "Black poplar (74/105) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Five Birch trees pack by LOLIPOP (sketchfab.com/lolipop_1707), CC-BY-4.0, changed by ReRBR",
+    "Larch tree by Georgeous (sketchfab.com/intice184), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (39/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (70/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (84/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (15/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (19/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (20/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (25/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Microsoft Rocketbox avatars (github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft, MIT, changed by ReRBR"
+   ],
+   "licence_texts": [
+    "GPL-3.0.txt",
+    "MIT-Microsoft-Rocketbox.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/playground-0.42.0/playground-0.42.0.zip",
+   "size": 262712493,
+   "sha256": "c64157b521237f43ad15e928602d0206fdd1489c7bbca74f53ce2d36576a3f3e",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/1.jpg",
+     "sha256": "1fb765612200e3c0badbf2a18bc82017e24cadab2c7e5a78b8ae241450d1c22d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/2.jpg",
+     "sha256": "6ed998753250ae695b15dc480fc0fa7759b85cd7f9f99ae4fb657b07760bb3b2"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/3.jpg",
+     "sha256": "386c3828b24c0a846db8af31a99080350e140d53875e3c322707aacfb43a9dcd"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
+     "sha256": "ffaab38c12135c3419b82af3feced0c5f59db3cb44f25f1169b5fa0b8c15ad5e"
     }
    ]
   }
