@@ -1,4 +1,4 @@
-7b233a367f55049741c86c391408053c34fe9f19b17031372f224c47cf5409d9a85a12f4ee21432a58b33b2c6143cca1a538607a8e7d955df018a207b8641001
+bae50ca85074d323d79f71561b6e20e5d2e07e2750f87e9b8acd95a1419fa26f7e9524d350a60d704a7ca341ffab1773cf88a388d64ed560556c9299ab4c3c09
 {
  "packs": [
   {
@@ -85,7 +85,7 @@
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
-     "sha256": "ffaab38c12135c3419b82af3feced0c5f59db3cb44f25f1169b5fa0b8c15ad5e"
+     "sha256": "c69038620885763c9825a11c5c0ffd38eefa8732a285138c5d2f4d702775211c"
     }
    ]
   },
@@ -279,7 +279,7 @@
    "id": "playground",
    "kind": "stage",
    "name": "Playground (rerbr)",
-   "about": "Free roam on gravel and tarmac: a test centre in an Ardennes valley",
+   "about": "Free roam on gravel and tarmac: a test centre in an Ardennes river valley, with a ford",
    "version": "0.42.0",
    "folder": "Playground (rerbr)",
    "driving": 2,
@@ -303,8 +303,8 @@
     "MIT-Microsoft-Rocketbox.txt"
    ],
    "url": "https://github.com/JodusNodus/rerbr-content/releases/download/playground-0.42.0/playground-0.42.0.zip",
-   "size": 262712493,
-   "sha256": "c64157b521237f43ad15e928602d0206fdd1489c7bbca74f53ce2d36576a3f3e",
+   "size": 282260540,
+   "sha256": "e74fbe3d418e873fbcbe8932a090b75763e62b23a62c5e49e8f4be12d50a7fa7",
    "pictures": [
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/1.jpg",
@@ -320,7 +320,7 @@
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
-     "sha256": "ffaab38c12135c3419b82af3feced0c5f59db3cb44f25f1169b5fa0b8c15ad5e"
+     "sha256": "c69038620885763c9825a11c5c0ffd38eefa8732a285138c5d2f4d702775211c"
     }
    ]
   }
