@@ -1,4 +1,4 @@
-9b8caa89af44781312b87227d065272ac59edbfce9b4b460d5abaca522c32efbaf601bc205fef699e9b3427610d45ff0b3b20c4a838e70280ed0ade5a3208e0a
+0b564aefcf9e09bad5e4582ede6ef71806ff27cd2ffac0b27701ffd4d9f65594091674bf76d5a5d20ea260f8a23b59e0d4173de7b0afc9230a97cf124c09ad05
 {
  "packs": [
   {
@@ -543,6 +543,43 @@
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/peugeot-205-t16-e2-grb/4.jpg",
      "sha256": "e35e26847ea1b33b7c582268986314098013706515c0da753f62a7f29d2b6957"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "ford-sierra-rs-cosworth-4x4-gra",
+   "kind": "car",
+   "name": "Ford Sierra RS Cosworth 4x4 Group A",
+   "about": "The turbocharged, four-wheel-drive Group A Sierra of 1991. Built for ReRBR's Experimental physics, where it drives best. In its works livery or plain white, with tarmac, gravel and snow setups",
+   "version": "1.2.0",
+   "folder": "ford-sierra-rs-cosworth-4x4-gra",
+   "driving": 2,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/ford-sierra-rs-cosworth-4x4-gra-1.2.0/ford-sierra-rs-cosworth-4x4-gra-1.2.0.zip",
+   "size": 78393642,
+   "sha256": "f2acbf84273aa04c53504954aff2ff7067c41fb7ae6f4010ce01dbafd5f54f22",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/1.jpg",
+     "sha256": "b377024830446634d89d53ab28c3151bb45c74523feb700c88956c2c39971b70"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/2.jpg",
+     "sha256": "560b8d5d7a8ab0020e312926d291a178d7b61997f9938547e9d25bce6a8d4306"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/3.jpg",
+     "sha256": "a289359cdb26c4b4c7e48860677e5e555b46526d6325b4878c2ab4dd608db6ca"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/4.jpg",
+     "sha256": "07383ec67739293be602f16a19624dc5fcebf7af549732b88171f467b70c7935"
     }
    ]
   }
