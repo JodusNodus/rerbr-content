@@ -4,7 +4,7 @@
   "kind": "car",
   "name": "Peugeot 205 Turbo 16 Evolution 2 Group B",
   "about": "The turbocharged, mid-engined, four-wheel-drive Group B Peugeot of 1986. Built for ReRBR's Experimental physics, where it drives best. In its works livery or plain dark grey, with tarmac, gravel and snow setups",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "folder": "peugeot-205-t16-e2-grb",
   "driving": 1,
   "min_rerbr": "0.1.0-alpha.12",
