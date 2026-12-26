@@ -1,4 +1,4 @@
-cb3197ceec94bfd4a46dbe84cbe8a53aae3266447d5847515e2d990b63421578ad674c44a586c59d5670d6ea73437bd7f3aecbe754dc84126a482bd9e6bc830c
+9b8caa89af44781312b87227d065272ac59edbfce9b4b460d5abaca522c32efbaf601bc205fef699e9b3427610d45ff0b3b20c4a838e70280ed0ade5a3208e0a
 {
  "packs": [
   {
@@ -506,6 +506,43 @@ cb3197ceec94bfd4a46dbe84cbe8a53aae3266447d5847515e2d990b63421578ad674c44a586c59d
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
      "sha256": "d87d4d0e80648ead56e147af02225d9ab233ef3c6ba7b6429c7e3a3f95ff75d1"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "peugeot-205-t16-e2-grb",
+   "kind": "car",
+   "name": "Peugeot 205 Turbo 16 Evolution 2 Group B",
+   "about": "The turbocharged, mid-engined, four-wheel-drive Group B Peugeot of 1986. Built for ReRBR's Experimental physics, where it drives best. In its works livery or plain dark grey, with tarmac, gravel and snow setups",
+   "version": "1.0.0",
+   "folder": "peugeot-205-t16-e2-grb",
+   "driving": 1,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/peugeot-205-t16-e2-grb-1.0.0/peugeot-205-t16-e2-grb-1.0.0.zip",
+   "size": 95065991,
+   "sha256": "d93c38629a61884cbb5fd757a65b46773825920554076acb6fc41615ec62d0e1",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/peugeot-205-t16-e2-grb/1.jpg",
+     "sha256": "744d3ba91d36fac5320649f6bc38b1d4774069209a173cfb2b95bb3d2fab3d61"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/peugeot-205-t16-e2-grb/2.jpg",
+     "sha256": "6318db7be6f989b72aa88c767e4a7ac605f5596f3148da449f0d826341b6bf2a"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/peugeot-205-t16-e2-grb/3.jpg",
+     "sha256": "dc7911c2ee247f4366e7df24229e1cfb59c082310a7b7264bf13e33f7624bb44"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/peugeot-205-t16-e2-grb/4.jpg",
+     "sha256": "e35e26847ea1b33b7c582268986314098013706515c0da753f62a7f29d2b6957"
     }
    ]
   }
