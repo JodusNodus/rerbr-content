@@ -1,4 +1,4 @@
-64964bd2af08ad2fae114e6858ad9346126370d4bbfc76080992681200a53a60fe18c2796bae0dead427e2b8b458c60907355cfa37e1afbceb2f02cc89c7bc0e
+fa699d01e73d5d500e6374358fc5b3f8c8cd5b6e9c7e056a711fda9e638903759594b67bfef66e267cf4cef82b2d2bf502e6d0554eec202e236cdd064886a70a
 {
  "packs": [
   {
@@ -781,6 +781,228 @@
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
      "sha256": "9de00f526ffbc7df0274613fc32a00f5d0223006f03c5ec46a071478d39f7274"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "alpine-a110-1600s-gr4",
+   "kind": "car",
+   "name": "Alpine A110 1600S Group 4",
+   "about": "The rear-engined Alpine of 1971. Built for ReRBR's Experimental physics, where it drives best. In the marks of the works cars or plain blue, with tarmac, gravel and snow setups",
+   "version": "1.3.0",
+   "folder": "alpine-a110-1600s-gr4",
+   "driving": 2,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/alpine-a110-1600s-gr4-1.3.0/alpine-a110-1600s-gr4-1.3.0.zip",
+   "size": 81498809,
+   "sha256": "be2d01caa66c4d85f05803499829c22210b1e94889a542075176d1a1f1b156cf",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/alpine-a110-1600s-gr4/1.jpg",
+     "sha256": "ac59944e53bb5b087c9958da8ef3b213146d4ed598ed98f9dace4787f6d97562"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/alpine-a110-1600s-gr4/2.jpg",
+     "sha256": "ac115a8510493eda1a1b04c59dc0bc6a5de94661619b863ce09417954abcdef8"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/alpine-a110-1600s-gr4/3.jpg",
+     "sha256": "a560e313557349a719d3faf30f7629fab4f2a5a22bc735d4ba4da9bbf4b1da6b"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/alpine-a110-1600s-gr4/4.jpg",
+     "sha256": "bfd34f43f09a267b9981d0add907309e426306a235e02afbd05c1695ecdc92a0"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "citroen-saxo-s1600",
+   "kind": "car",
+   "name": "Citroën Saxo Super 1600",
+   "about": "The front-wheel-drive Super 1600 Saxo of 2001. Built for ReRBR's Experimental physics, where it drives best. In its works livery or plain red, with tarmac, gravel and snow setups",
+   "version": "1.2.0",
+   "folder": "citroen-saxo-s1600",
+   "driving": 2,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/citroen-saxo-s1600-1.2.0/citroen-saxo-s1600-1.2.0.zip",
+   "size": 88152408,
+   "sha256": "d57f5ae1f8a38f0b6c151c4d2ac4a6110bb9b9cfa4cee6308c7109ecefff8495",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/citroen-saxo-s1600/1.jpg",
+     "sha256": "a45b7ef993c91f44be5d6e24498c0736345c2655c7df57f33733bd112ce67b72"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/citroen-saxo-s1600/2.jpg",
+     "sha256": "e0105dbf2ed9f27f6cd48ceff4dce5a124f53bf63ac3bf6591da0c85c996bcbf"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/citroen-saxo-s1600/3.jpg",
+     "sha256": "39b8af5e586f10902e334aa9e59a802b2f1623a2113c3b1888759d5ee9a0765d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/citroen-saxo-s1600/4.jpg",
+     "sha256": "fd85b4e5b945617e1d3dfbf40cc9681b91e99973c34676a2dca3307f28d8023c"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "ford-sierra-rs-cosworth-4x4-gra",
+   "kind": "car",
+   "name": "Ford Sierra RS Cosworth 4x4 Group A",
+   "about": "The turbocharged, four-wheel-drive Group A Sierra of 1991. Built for ReRBR's Experimental physics, where it drives best. In its works livery or plain white, with tarmac, gravel and snow setups",
+   "version": "1.3.0",
+   "folder": "ford-sierra-rs-cosworth-4x4-gra",
+   "driving": 3,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/ford-sierra-rs-cosworth-4x4-gra-1.3.0/ford-sierra-rs-cosworth-4x4-gra-1.3.0.zip",
+   "size": 78393852,
+   "sha256": "a3a692100ee8c65f88a5bc9c9e6618a81d0dc95e2f16b136d6a570db5fdc0491",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/1.jpg",
+     "sha256": "b377024830446634d89d53ab28c3151bb45c74523feb700c88956c2c39971b70"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/2.jpg",
+     "sha256": "560b8d5d7a8ab0020e312926d291a178d7b61997f9938547e9d25bce6a8d4306"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/3.jpg",
+     "sha256": "a289359cdb26c4b4c7e48860677e5e555b46526d6325b4878c2ab4dd608db6ca"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/ford-sierra-rs-cosworth-4x4-gra/4.jpg",
+     "sha256": "07383ec67739293be602f16a19624dc5fcebf7af549732b88171f467b70c7935"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "lancia-rally-037-grb",
+   "kind": "car",
+   "name": "Lancia Rally 037 Evolution Group B",
+   "about": "The supercharged, mid-engined Group B Lancia of 1983. Built for ReRBR's Experimental physics, where it drives best. In its works livery or plain red, with tarmac, gravel and snow setups",
+   "version": "1.3.0",
+   "folder": "lancia-rally-037-grb",
+   "driving": 2,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/lancia-rally-037-grb-1.3.0/lancia-rally-037-grb-1.3.0.zip",
+   "size": 86692026,
+   "sha256": "e63d364d78994e9b53b59e3758b068c5bcc66018cbf0022ad4de4f5b93aadec5",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/lancia-rally-037-grb/1.jpg",
+     "sha256": "da32d52171eb1ef00f32e72788a07e7c134e6fd84862a5cad23013abae803068"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/lancia-rally-037-grb/2.jpg",
+     "sha256": "87f9659a8a6935b0bd3cecc5047b4dfc5de148922b446e5bd8ede57ed10d571f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/lancia-rally-037-grb/3.jpg",
+     "sha256": "4cb657a043e3709c46021786312fcc542c968cfe0c4e5bfb8d87ed2debe3f5cb"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/lancia-rally-037-grb/4.jpg",
+     "sha256": "cea1d9d979f23ee3e4df70abaaf58e0c0b128be6b38298e477fafdd851acd33d"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "peugeot-205-t16-e2-grb",
+   "kind": "car",
+   "name": "Peugeot 205 Turbo 16 Evolution 2 Group B",
+   "about": "The turbocharged, mid-engined, four-wheel-drive Group B Peugeot of 1986. Built for ReRBR's Experimental physics, where it drives best. In its works livery or plain dark grey, with tarmac, gravel and snow setups",
+   "version": "1.2.0",
+   "folder": "peugeot-205-t16-e2-grb",
+   "driving": 2,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/peugeot-205-t16-e2-grb-1.2.0/peugeot-205-t16-e2-grb-1.2.0.zip",
+   "size": 95066354,
+   "sha256": "064087fc6c6d53b26ee55044e571a32c535557c3d762ebb70e63fe0eb3896738",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/peugeot-205-t16-e2-grb/1.jpg",
+     "sha256": "744d3ba91d36fac5320649f6bc38b1d4774069209a173cfb2b95bb3d2fab3d61"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/peugeot-205-t16-e2-grb/2.jpg",
+     "sha256": "6318db7be6f989b72aa88c767e4a7ac605f5596f3148da449f0d826341b6bf2a"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/peugeot-205-t16-e2-grb/3.jpg",
+     "sha256": "dc7911c2ee247f4366e7df24229e1cfb59c082310a7b7264bf13e33f7624bb44"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/peugeot-205-t16-e2-grb/4.jpg",
+     "sha256": "e35e26847ea1b33b7c582268986314098013706515c0da753f62a7f29d2b6957"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "vw-golf-ii-gti-16v-gra",
+   "kind": "car",
+   "name": "VW Golf II GTI 16V Group A",
+   "about": "The front-wheel-drive Group A Golf of 1987. Built for ReRBR's Experimental physics, where it drives best. In its works livery or plain red, with tarmac, gravel and snow setups",
+   "version": "1.4.0",
+   "folder": "vw-golf-ii-gti-16v-gra",
+   "driving": 2,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [],
+   "licence_texts": [
+    "GPL-3.0.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/vw-golf-ii-gti-16v-gra-1.4.0/vw-golf-ii-gti-16v-gra-1.4.0.zip",
+   "size": 82343293,
+   "sha256": "ed2ce10ec17cf14bb02e1067e87ef24d1f0da359756ad38a13e8a8f4455fb5a4",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/1.jpg",
+     "sha256": "5f3c4bbb4fc5675bc55b977243be854c574b29df6ce472c2c8539cd53ab74ff1"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/2.jpg",
+     "sha256": "9d0c761ffb10a5c139a830e1110ad78ba44102a82c82030e681db38ad5cea025"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/3.jpg",
+     "sha256": "f11b7e75919602c72d1103a1f87a2940781617f4fad2910caeba31763aa081b1"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
+     "sha256": "d87d4d0e80648ead56e147af02225d9ab233ef3c6ba7b6429c7e3a3f95ff75d1"
     }
    ]
   }
