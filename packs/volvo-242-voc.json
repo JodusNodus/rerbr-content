@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "volvo-242-voc",
+  "kind": "car",
+  "name": "Volvo 242 VOC",
+  "about": "The rear-wheel-drive Volvo that amateurs rally in Sweden's Volvo Original Cup, a 1984 car on standard parts. Built for ReRBR's Experimental physics, where it drives best. In a club car's worn paint or plain beige, with tarmac, gravel and snow setups",
+  "version": "1.0.0",
+  "folder": "volvo-242-voc",
+  "driving": 1,
+  "min_rerbr": "0.1.0-alpha.13",
+  "licence": "GPL-3.0-or-later",
+  "credits": [],
+  "licence_texts": [
+    "GPL-3.0.txt"
+  ]
+}
