@@ -1,4 +1,4 @@
-bedbef89dbf1bf3bd63b657c7f4d8c87b28ecca5e0fa58a23aad3ddfce0fafb5e0d4eef721c2ce11b05a74a9aa0ff33bc68a3306a4125f06b1849a0286dc9b0c
+64964bd2af08ad2fae114e6858ad9346126370d4bbfc76080992681200a53a60fe18c2796bae0dead427e2b8b458c60907355cfa37e1afbceb2f02cc89c7bc0e
 {
  "packs": [
   {
@@ -73,19 +73,19 @@ bedbef89dbf1bf3bd63b657c7f4d8c87b28ecca5e0fa58a23aad3ddfce0fafb5e0d4eef721c2ce11
    "pictures": [
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/1.jpg",
-     "sha256": "f4418129c050c2e0c2273511ee0955f19129462c4cb66dc633d07b9a1a0bd4d5"
+     "sha256": "7224814d3b058a3bf32e0e5ae46776c8fafcefaceeba4dfb25b53cb70bc571b7"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/2.jpg",
-     "sha256": "6ed998753250ae695b15dc480fc0fa7759b85cd7f9f99ae4fb657b07760bb3b2"
+     "sha256": "f585a529fbbd0bbfcc514ebd7b8aad046d5edf0ff836ea96f10188dd3524d569"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/3.jpg",
-     "sha256": "386c3828b24c0a846db8af31a99080350e140d53875e3c322707aacfb43a9dcd"
+     "sha256": "12ac35253d2e5c2ebc26f9d8be3386dab064cf0ae8e48737d40c73e2b46fbcb1"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
-     "sha256": "c69038620885763c9825a11c5c0ffd38eefa8732a285138c5d2f4d702775211c"
+     "sha256": "9de00f526ffbc7df0274613fc32a00f5d0223006f03c5ec46a071478d39f7274"
     }
    ]
   },
@@ -308,19 +308,19 @@ bedbef89dbf1bf3bd63b657c7f4d8c87b28ecca5e0fa58a23aad3ddfce0fafb5e0d4eef721c2ce11
    "pictures": [
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/1.jpg",
-     "sha256": "f4418129c050c2e0c2273511ee0955f19129462c4cb66dc633d07b9a1a0bd4d5"
+     "sha256": "7224814d3b058a3bf32e0e5ae46776c8fafcefaceeba4dfb25b53cb70bc571b7"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/2.jpg",
-     "sha256": "6ed998753250ae695b15dc480fc0fa7759b85cd7f9f99ae4fb657b07760bb3b2"
+     "sha256": "f585a529fbbd0bbfcc514ebd7b8aad046d5edf0ff836ea96f10188dd3524d569"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/3.jpg",
-     "sha256": "386c3828b24c0a846db8af31a99080350e140d53875e3c322707aacfb43a9dcd"
+     "sha256": "12ac35253d2e5c2ebc26f9d8be3386dab064cf0ae8e48737d40c73e2b46fbcb1"
     },
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
-     "sha256": "c69038620885763c9825a11c5c0ffd38eefa8732a285138c5d2f4d702775211c"
+     "sha256": "9de00f526ffbc7df0274613fc32a00f5d0223006f03c5ec46a071478d39f7274"
     }
    ]
   },
@@ -728,6 +728,59 @@ bedbef89dbf1bf3bd63b657c7f4d8c87b28ecca5e0fa58a23aad3ddfce0fafb5e0d4eef721c2ce11
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
      "sha256": "d87d4d0e80648ead56e147af02225d9ab233ef3c6ba7b6429c7e3a3f95ff75d1"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "playground",
+   "kind": "stage",
+   "name": "Playground (rerbr)",
+   "about": "Free roam on gravel and tarmac: an old slate quarry, a hamlet and a forest road in the Ardennes",
+   "version": "0.50.0",
+   "folder": "Playground (rerbr)",
+   "driving": 3,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [
+    "Black poplar (74/105) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Corylus Avellana - Folla 2 by mglnx (sketchfab.com/mglnx), CC-BY-4.0, changed by ReRBR",
+    "Five Birch trees pack by LOLIPOP (sketchfab.com/lolipop_1707), CC-BY-4.0, changed by ReRBR",
+    "Fraxinus Excelsior - Folla by mglnx (sketchfab.com/mglnx), CC-BY-4.0, changed by ReRBR",
+    "Larch tree by Georgeous (sketchfab.com/intice184), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (39/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (70/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (84/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (15/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (19/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (20/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (25/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Petiolate oak tree by Georgeous (sketchfab.com/intice184), CC-BY-4.0, changed by ReRBR",
+    "Microsoft Rocketbox avatars (github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft, MIT, changed by ReRBR"
+   ],
+   "licence_texts": [
+    "GPL-3.0.txt",
+    "MIT-Microsoft-Rocketbox.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/playground-0.50.0/playground-0.50.0.zip",
+   "size": 314501637,
+   "sha256": "897381127f2c9757a98218a226c8dd43dee6395f4738f350045d594a8022a51e",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/1.jpg",
+     "sha256": "7224814d3b058a3bf32e0e5ae46776c8fafcefaceeba4dfb25b53cb70bc571b7"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/2.jpg",
+     "sha256": "f585a529fbbd0bbfcc514ebd7b8aad046d5edf0ff836ea96f10188dd3524d569"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/3.jpg",
+     "sha256": "12ac35253d2e5c2ebc26f9d8be3386dab064cf0ae8e48737d40c73e2b46fbcb1"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
+     "sha256": "9de00f526ffbc7df0274613fc32a00f5d0223006f03c5ec46a071478d39f7274"
     }
    ]
   }
