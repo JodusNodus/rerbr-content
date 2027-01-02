@@ -1,4 +1,4 @@
-fa699d01e73d5d500e6374358fc5b3f8c8cd5b6e9c7e056a711fda9e638903759594b67bfef66e267cf4cef82b2d2bf502e6d0554eec202e236cdd064886a70a
+c21f7a503960aeb5d4f4eab3040574d7065e3297ddbffe710c7b844da99e1f2b2d3c08f65c7c13ec967cd3aab5eca3a6b28f0081b3eba1514905fd9b3c22b203
 {
  "packs": [
   {
@@ -1003,6 +1003,59 @@ fa699d01e73d5d500e6374358fc5b3f8c8cd5b6e9c7e056a711fda9e638903759594b67bfef66e26
     {
      "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/vw-golf-ii-gti-16v-gra/4.jpg",
      "sha256": "d87d4d0e80648ead56e147af02225d9ab233ef3c6ba7b6429c7e3a3f95ff75d1"
+    }
+   ]
+  },
+  {
+   "format": 1,
+   "id": "playground",
+   "kind": "stage",
+   "name": "Playground (rerbr)",
+   "about": "Free roam on gravel and tarmac: an old slate quarry, a hamlet and a forest road in the Ardennes",
+   "version": "0.51.0",
+   "folder": "Playground (rerbr)",
+   "driving": 4,
+   "min_rerbr": "0.1.0-alpha.12",
+   "licence": "GPL-3.0-or-later",
+   "credits": [
+    "Black poplar (74/105) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Corylus Avellana - Folla 2 by mglnx (sketchfab.com/mglnx), CC-BY-4.0, changed by ReRBR",
+    "Five Birch trees pack by LOLIPOP (sketchfab.com/lolipop_1707), CC-BY-4.0, changed by ReRBR",
+    "Fraxinus Excelsior - Folla by mglnx (sketchfab.com/mglnx), CC-BY-4.0, changed by ReRBR",
+    "Larch tree by Georgeous (sketchfab.com/intice184), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (39/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (70/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Northern red oak (84/138) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (15/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (19/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (20/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Norway spruce (25/43) by PlantCatalog (sketchfab.com/PlantCatalog), CC-BY-4.0, changed by ReRBR",
+    "Petiolate oak tree by Georgeous (sketchfab.com/intice184), CC-BY-4.0, changed by ReRBR",
+    "Microsoft Rocketbox avatars (github.com/microsoft/Microsoft-Rocketbox), Copyright (c) 2020 Microsoft, MIT, changed by ReRBR"
+   ],
+   "licence_texts": [
+    "GPL-3.0.txt",
+    "MIT-Microsoft-Rocketbox.txt"
+   ],
+   "url": "https://github.com/JodusNodus/rerbr-content/releases/download/playground-0.51.0/playground-0.51.0.zip",
+   "size": 322240424,
+   "sha256": "bdfcf90f2d1f130852a4f051f1aaac3394b2413e996f9ec5fb0c9dd2f3f67011",
+   "pictures": [
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/1.jpg",
+     "sha256": "7224814d3b058a3bf32e0e5ae46776c8fafcefaceeba4dfb25b53cb70bc571b7"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/2.jpg",
+     "sha256": "f585a529fbbd0bbfcc514ebd7b8aad046d5edf0ff836ea96f10188dd3524d569"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/3.jpg",
+     "sha256": "12ac35253d2e5c2ebc26f9d8be3386dab064cf0ae8e48737d40c73e2b46fbcb1"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/JodusNodus/rerbr-content/main/pictures/playground/4.jpg",
+     "sha256": "9de00f526ffbc7df0274613fc32a00f5d0223006f03c5ec46a071478d39f7274"
     }
    ]
   }

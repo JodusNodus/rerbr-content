@@ -4,9 +4,9 @@
   "kind": "stage",
   "name": "Playground (rerbr)",
   "about": "Free roam on gravel and tarmac: an old slate quarry, a hamlet and a forest road in the Ardennes",
-  "version": "0.50.0",
+  "version": "0.51.0",
   "folder": "Playground (rerbr)",
-  "driving": 3,
+  "driving": 4,
   "min_rerbr": "0.1.0-alpha.12",
   "licence": "GPL-3.0-or-later",
   "credits": [
