@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "id": "subaru-impreza-wrc2000",
+  "kind": "car",
+  "name": "Subaru Impreza WRC2000",
+  "about": "The turbocharged, four-wheel-drive Impreza that Richard Burns won the 2000 Rally GB in. Built for ReRBR's own physics, where it drives best. In its works livery or plain blue, with tarmac, gravel and snow setups",
+  "version": "1.0.0",
+  "folder": "subaru-impreza-wrc2000",
+  "driving": 1,
+  "min_rerbr": "0.1.0-alpha.13",
+  "licence": "GPL-3.0-or-later",
+  "credits": [],
+  "licence_texts": [
+    "GPL-3.0.txt"
+  ]
+}
